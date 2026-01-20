@@ -123,3 +123,8 @@ DERIVATIVES_DIR = BIDS_ROOT / 'derivatives' / 'mask'
   * **`FileNotFoundError: participants.tsv`**: You are likely running `start_segmentation.py` from a subfolder. Move the script to the root folder containing `participants.tsv`.
   * **"Could not find T2 scan"**: Ensure you have downloaded the raw anatomical data for the subject (`sub-XXX/anat/`).
   * **Napari Window is Blank**: Sometimes Napari opens behind other windows. Check your taskbar.
+
+![Nifti Editor](1.png)
+![Nifti Editor](2.png)
+![Nifti Editor](3.png)
+
